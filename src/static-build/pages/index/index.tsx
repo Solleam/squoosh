@@ -27,7 +27,7 @@ interface Props {}
 const Index: FunctionalComponent<Props> = () => (
   <html lang="en">
     <head>
-      <title>Squoosh</title>
+      <title>Squoosh · Solleam</title>
       <meta
         name="description"
         content="Squoosh is the ultimate image optimizer that allows you to compress and compare images with different codecs in your browser."
@@ -99,6 +99,13 @@ const Index: FunctionalComponent<Props> = () => (
           </snack-bar>
         </noscript>
       </div>
+      <a
+        href="https://solleam.com/tools"
+        title="返回 Solleam 工具矩阵"
+        style="position:fixed;right:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(24,24,27,0.82);color:#f4f4f5;font:500 12px/1 -apple-system,BlinkMacSystemFont,sans-serif;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.14);box-shadow:0 4px 12px rgba(0,0,0,0.15);"
+      >
+        ← Solleam
+      </a>
       <script
         dangerouslySetInnerHTML={{
           __html: escapeStyleScriptContent(allSrc),
