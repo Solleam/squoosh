@@ -17,7 +17,7 @@ import initialCss from 'initial-css:';
 import { allSrc } from 'client-bundle:client/initial-app';
 import favicon from 'url:static-build/assets/favicon.ico';
 import ogImage from 'url:static-build/assets/icon-large-maskable.png';
-import { escapeStyleScriptContent, siteOrigin } from 'static-build/utils';
+import { escapeStyleScriptContent } from 'static-build/utils';
 import Intro from 'shared/prerendered-app/Intro';
 import snackbarCss from 'css:../../../shared/custom-els/snack-bar/styles.css';
 import * as snackbarStyle from '../../../shared/custom-els/snack-bar/styles.css';
@@ -34,13 +34,12 @@ const Index: FunctionalComponent<Props> = () => (
         content="Squoosh is the ultimate image optimizer that allows you to compress and compare images with different codecs in your browser."
       />
       <meta name="twitter:card" content="summary" />
-      <meta name="twitter:site" content="@SquooshApp" />
-      <meta property="og:title" content="Squoosh" />
+      <meta property="og:title" content="Squoosh · Solleam" />
       <meta property="og:type" content="website" />
-      <meta property="og:image" content={`${siteOrigin}${ogImage}`} />
+      <meta property="og:image" content="https://solleam.com/default-og.jpg" />
       <meta
         property="og:image:secure_url"
-        content={`${siteOrigin}${ogImage}`}
+        content="https://solleam.com/default-og.jpg"
       />
       <meta property="og:image:type" content="image/png" />
       <meta property="og:image:width" content="500" />
@@ -63,7 +62,7 @@ const Index: FunctionalComponent<Props> = () => (
       <link rel="apple-touch-icon" href={ogImage} />
       <meta name="theme-color" content="#ff3385" />
       <link rel="manifest" href="/manifest.json" />
-      <link rel="canonical" href={siteOrigin} />
+      <link rel="canonical" href="https://img.solleam.com/" />
       <style
         dangerouslySetInnerHTML={{ __html: escapeStyleScriptContent(baseCss) }}
       />
